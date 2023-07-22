@@ -7,7 +7,7 @@ the bar can either be placed in the top or the bottom of the screen.
 ## as a taskbar replacement
 * if you wish to use the bar as a replacement for the windows taskbar, you may do so with the following steps:
 
-**note that rainmeter can only replicate the stock taskbar and it's functionalities up to a limit and at least for now, it can never be a complete replacement for the taskbar.**
+**note that rainmeter can only replicate the stock taskbar and it's functionalities up to a limit and as of right now, it cannot be a complete replacement for the taskbar.**
 
 1. right click the skin, `open settings`
 2. navigate to the `configure` tab
