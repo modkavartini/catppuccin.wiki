@@ -10,4 +10,4 @@
 * it should work just fine on windows 10 and older systems. (possibly. have not checked so just trust me bro)
 
 ### updater
-* certain antivirus softwares find the updater skin to be malicious (such as bitdefender). in which case you can just either disable your goofy ahh antivirus or whitelist the "threat"
+* certain antivirus softwares (such as bitdefender) find the updater skin to be malicious. in which case you can just either disable your goofy ahh antivirus or whitelist the "threat"
