@@ -1,8 +1,7 @@
 # known issues
 ### focus plugin
-* **popups do not auto-dismiss themselves when you click outside of them:**
-* the focus plugin you have might be a later version which currently has a few bugs. (this happens if you have installed droptop which uses the later version of the plugin)
-* to fix this you can force-replace the later version with the working version that ships with this skin by running the .rmskin installer again while making sure to check the box for `Focus`.
+* ~~**popups do not auto-dismiss themselves when you click outside of them:**~~
+* fixed in v1.3.0
 
 ### tray
 * the the right-click tray, as of right now, will show up only if you had opened it from the windows taskbar at least once per explorer restart.
