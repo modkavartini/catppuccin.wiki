@@ -11,6 +11,6 @@ the bar can either be placed in the top or the bottom of the screen.
 
 1. right click the skin, `open settings`
 2. navigate to the `configure` tab
-3. click on the big red text that says `replicate taskbar`
-* what this option essentially does is toggle `reserve space` on while taking a backup of your paddings and corner radius.
-* if you wish to undo this you can simply click on the `revert back` button which disables the function and restores your paddings and corner radius.
+3. click on any of the big red texts according to your needs:
+
+![configure](https://github.com/modkavartini/catppuccin/assets/81793953/9822fcb5-9976-4b84-a3f7-0833aaf00c00)
