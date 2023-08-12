@@ -4,7 +4,7 @@
 * fixed in v1.3.0
 
 ### tray
-* the the right-click tray, as of right now, will show up only if you had opened it from the windows taskbar at least once per explorer restart.
+* the right-click tray, as of right now, will show up only if you had opened it from the windows taskbar at least once per explorer restart.
 * it will work in windows 11 **with** [StartAllBack](https://www.startallback.com/) or any similar software which can revert the taskbar to the win 10 style.
 * it should work just fine on windows 10 and older systems. (possibly. have not checked so just trust me bro)
 
