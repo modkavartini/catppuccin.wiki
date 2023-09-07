@@ -5,4 +5,4 @@
 OR
 - contact me on [discord](https://discord.com/users/944986926400811008) 
 
-for any help/queries, you may also dm me on discord or use the [rainmeter discord server](https://discord.gg/rainmeter) and ping me :3
+for any help/queries, you may also dm me on discord or use the [rainmeter discord server](https://discord.gg/rainmeter)'s #help channel and ping me :3
