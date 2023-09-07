@@ -1,5 +1,5 @@
 ### got any cool suggestions/improvements/feedback?! 
-#### you can either:
+**you can either:**
 - publish a new [issue](https://github.com/modkavartini/catppuccin/issues) and hope to god that i check my github
 
 OR
