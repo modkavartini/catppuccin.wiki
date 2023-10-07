@@ -1,7 +1,7 @@
 # known issues
-### focus plugin
-* ~~**popups do not auto-dismiss themselves when you click outside of them:**~~
-* fixed in v1.3.0
+### cpu
+* the cpu info might not be the same as of that in your task manager.
+* more information [here](https://forum.rainmeter.net/viewtopic.php?t=41353#p210147).
 
 ### tray
 * the right-click tray, as of right now, will show up only if you had opened it from the windows taskbar at least once per explorer restart.
